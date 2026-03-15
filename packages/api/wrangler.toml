@@ -1,0 +1,12 @@
+name = "spendwise-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-05"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ENVIRONMENT = "development"
+
+# Set these via `wrangler secret put`:
+# DATABASE_URL - Neon DB connection string
+# JWT_SECRET - Secret for signing JWTs
+# OPENAI_API_KEY - OpenAI API key
